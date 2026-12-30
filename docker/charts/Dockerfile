@@ -1,4 +1,4 @@
-FROM python:3.14.11-slim
+FROM python:3.15.3-slim
 
 # Install uv
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
